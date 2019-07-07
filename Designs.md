@@ -11,11 +11,11 @@ single sided PCB when KiCAD and FreeRouting is used.
 
 ## Commands
 
-After exporting PCB to `Specctra DSN`, I used the following command to invoke
-FreeRouting.
+After exporting PCB to `Specctra DSN` (`File->Export`), I used the following command to invoke
+FreeRouting (assuming you saved your export to `AnimalBehaviour.dsn` file)
 
 ```
 java -jar /opt/layout/bin/freeRouting.jar -de AnimalBehaviour.dsn 
 ```
-If routing is successful, then export the results to session file and import
-it back into KiCAD. 
+If routing is successful, export final result to a session file. And import
+this session file back into KiCAD. Routing is done!
