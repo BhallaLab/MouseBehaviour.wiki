@@ -8,3 +8,14 @@ After installation on `OpenSUSE/Ubuntu` , you can find FreeRouting java binary a
 
 [This video](https://www.youtube.com/watch?v=LDC5TLkJEqI) explains how to force
 single sided PCB when KiCAD and FreeRouting is used. 
+
+## Commands
+
+After exporting PCB to `Specctra DSN`, I used the following command to invoke
+FreeRouting.
+
+```
+java -jar /opt/layout/bin/freeRouting.jar -de AnimalBehaviour.dsn 
+```
+If routing is successful, then export the results to session file and import
+it back into KiCAD. 
